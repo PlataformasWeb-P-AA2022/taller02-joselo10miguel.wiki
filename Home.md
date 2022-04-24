@@ -87,6 +87,7 @@ Es un Entorno completamente administrado para ejecutar apps alojadas en contened
 Es una plataforma para modernizar las apps existentes y crear apps nuevas.
 ### Cloud Functuions:
 Platafora de procesamiento controlaa por eventos para servicios y apps en la nube.
+__________________________________________________________________________________________________________________________________________________
 #### Autores:
 - ESPINOSA CAMPOVERDE ANTHONNY DAMIAN
 - ORDOÑEZ SANMARTIN JOSELITO MIGUEL
