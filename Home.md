@@ -87,7 +87,11 @@ Es un Entorno completamente administrado para ejecutar apps alojadas en contened
 Es una plataforma para modernizar las apps existentes y crear apps nuevas.
 ### Cloud Functuions:
 Platafora de procesamiento controlaa por eventos para servicios y apps en la nube.
+#### Autores:
+- ESPINOSA CAMPOVERDE ANTHONNY DAMIAN
+- ORDOÑEZ SANMARTIN JOSELITO MIGUEL
 #### Tomada informacion de:
+*  https://www.ibm.com/cloud
 * https://www.google.com/search?q=tipos+de+servicios+en+la+nube+que+ofrece+google&rlz=1C1PRFI_enEC979EC979&oq=tipos+de+servicios+en+la+nube+que+ofrece+google+&aqs=chrome..69i57j33i160l5.14325j0j7&sourceid=chrome&ie=UTF-8
 
 * https://cloud.google.com/products?hl=es-419#security-and-identity
